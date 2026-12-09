@@ -11,8 +11,6 @@ rtp://239.3.1.107:8001
 rtp://239.3.1.109:8001
 #EXTINF:-1 tvg-id="77" tvg-name="金鹰纪实高清" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HuNan_JingYingJiShi.png" group-title="IPv6数字",金鹰纪实
 rtp://239.3.1.58:8156
-#EXTINF:-1 tvg-id="80" tvg-name="证券服务" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/GanSu_ZhengQuanFuWu.png" group-title="IPv6数字",证券服务
-rtp://239.3.1.24:8001
 #EXTINF:-1 tvg-id="66" tvg-name="睛彩竞技" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiJingJi.png" group-title="IPv6数字",睛彩竞技
 rtp://239.3.1.125:8001
 #EXTINF:-1 tvg-id="67" tvg-name="睛彩篮球" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiLanQiu.png" group-title="IPv6数字",睛彩篮球
@@ -43,6 +41,8 @@ rtp://239.3.1.91:4120
 rtp://239.3.1.92:4120
 #EXTINF:-1 tvg-id="377" tvg-name="家庭影院" group-title="IPv6数字",家庭影院
 rtp://239.3.1.93:4120
+#EXTINF:-1 tvg-id="372" tvg-name="红色影院" group-title="IPv6数字",红色影院
+rtp://239.3.1.88:4120
 #EXTINF:-1 tvg-id="378" tvg-name="星影" group-title="IPv6数字",星影高清
 rtp://239.3.1.94:4120
 #EXTINF:-1 tvg-id="368" tvg-name="光影" group-title="IPv6数字",光影高清
